@@ -1,0 +1,33 @@
+// Version: 1.0.0
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type SaleRecord__816588212 =
+  {
+    date : Text;
+    id : Nat;
+    inventory : Nat;
+    productName : Text;
+    quantity : Nat;
+    revenue : Float
+  };
+type TrainingResult__545055045 =
+  {
+    accuracy : Float;
+    dataPointsProcessed : Nat;
+    modelExplanation : Text;
+    trainedAt : Int
+  };
+actor {
+  stable salesData :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?SaleRecord__816588212]];
+      var elementIndex : Nat__490723111
+    };
+  stable trainingLog :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?TrainingResult__545055045]];
+      var elementIndex : Nat__490723111
+    }
+};

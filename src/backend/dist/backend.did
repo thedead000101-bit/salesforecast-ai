@@ -1,0 +1,46 @@
+type TrainingResult = 
+ record {
+   accuracy: float64;
+   dataPointsProcessed: nat;
+   modelExplanation: text;
+   trainedAt: int;
+ };
+type StockAlert = 
+ record {
+   currentInventory: nat;
+   forecastedDemand: float64;
+   productName: text;
+   shortageQuantity: float64;
+ };
+type SaleRecord = 
+ record {
+   date: text;
+   id: nat;
+   inventory: nat;
+   productName: text;
+   quantity: nat;
+   revenue: float64;
+ };
+type Forecast = 
+ record {
+   confidenceScore: float64;
+   predictedQuantity: float64;
+   predictedRevenue: float64;
+   productName: text;
+ };
+type CustomerTrend = 
+ record {
+   avgOrderValue: float64;
+   repeatCustomerRate: float64;
+   trendDate: text;
+ };
+service : {
+  clearData: () -> ();
+  getCustomerTrends: () -> (vec CustomerTrend);
+  getForecast: () -> (vec Forecast);
+  getSampleData: () -> (vec SaleRecord);
+  getStockAlerts: () -> (vec StockAlert);
+  getTopProducts: (limit: nat) -> (vec Forecast);
+  getTrainingLogs: () -> (TrainingResult);
+  uploadSalesData: (records: vec SaleRecord) -> (TrainingResult);
+}

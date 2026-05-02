@@ -1,0 +1,25 @@
+{
+  "overview": "A Sales Prediction AI dashboard that learns from historical business sales data to forecast future revenue, rank top products, analyze customer trends, and surface stock shortage alerts — all with beginner-friendly, commented code.",
+  "features": [
+    "Upload historical sales CSV data with drag-and-drop",
+    "Automatic ML model training with accuracy metrics and progress tracking",
+    "30-day revenue forecast chart with predicted vs. historical trend",
+    "Top 5 products by forecasted demand",
+    "Customer trend analysis with repeat rate and average order value",
+    "Stock shortage alerts when demand exceeds inventory",
+    "Demo dataset preloaded for immediate exploration",
+    "Beginner-friendly commented code throughout"
+  ],
+  "category": "productivity-analytics",
+  "tags": [
+    "sales",
+    "forecasting",
+    "ai",
+    "dashboard",
+    "analytics",
+    "machine-learning",
+    "inventory",
+    "revenue"
+  ],
+  "last_updated": "2026-05-02T13:13:06.581Z"
+}
